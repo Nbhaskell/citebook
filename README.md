@@ -214,6 +214,7 @@ Citebook is the sixth project in a suite: rag-project (answers from documents), 
 - [citedesk](https://github.com/Nbhaskell/citedesk): the source of the invented business.
 - [citetally](https://github.com/Nbhaskell/citetally): the invoice desk for the same business.
 - [citewise-markets](https://github.com/Nbhaskell/citewise-markets): checked research answers.
+- [citebrief](https://github.com/Nbhaskell/citebrief): a morning brief that reads Citebook, Citedesk, and Citetally read-only.
 
 ## License
 
