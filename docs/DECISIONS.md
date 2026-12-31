@@ -529,3 +529,8 @@ The customer widget and the demo page are out of scope: they keep their own look
 - **Settings sent.** Thinking follows `CITEBOOK_ENABLE_THINKING` as with Ollama: off is `disabled`, on is `adaptive`. Effort is the model default (`medium`). No temperature or seed: the model refuses non-default sampling values, so hosted runs are not seeded and repeats can differ. `max_tokens` is 4096. Automatic prompt caching is on; it changes the price, not the reply.
 - **Failures.** API errors, timeouts and connection errors raise `ModelUnavailable` with the error class name only, so the loop's retry and fallback apply. A `refusal` or `max_tokens` stop gives an empty turn, which the loop treats in the same way.
 - **Cost record.** The provider sums the API usage fields (input, output, cache read and cache write tokens); `tools/eval_run.py` writes the sum for each scenario run into `results.jsonl` as `usage`. Cost is computed from these counts at the price above, not read from the provider invoice.
+
+### D-100. Development tools with security advisories updated (2026-12-30)
+Open Dependabot alerts covered `cross-spawn` and `minimatch`, both reached only through development tools; nothing that ships changed. Now `cross-spawn` 7.1.2, `eslint` 10.17.0 and `typescript-eslint` 8.76.0, which brings `minimatch` 11.0.31. The transitive package `js-yaml` moved to a fixed release with `npm audit fix`.
+
+Checked: `npm audit` 0, `pip-audit` clean, 997 Python tests, 27 web tests, and lint, types, API types and build pass.
